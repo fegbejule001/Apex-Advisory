@@ -1,0 +1,6 @@
+{
+  "name": "Apex Advisory",
+  "description": "Premium Corporate Audit, Compliance, Tax and Business Consulting Solutions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
